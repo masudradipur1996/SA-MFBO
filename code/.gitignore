@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+output/logs/*
+output/results/*/data/
+nohup.out
+*.egg-info/
+
+# editor and session files
+.idea/
+*.iml
+.Rhistory

@@ -1,0 +1,15 @@
+torch>=2.0
+gpytorch>=1.11
+botorch>=0.16.1
+numpy
+scipy
+matplotlib
+cma>=3.3
+xgboost>=2.0
+scikit-learn>=1.3
+pytest
+# LassoDNA180 only (install once on the cluster; downloads the DNA dataset
+# on first use):
+#   pip install git+https://github.com/ksehic/LassoBench.git
+# After environment setup, freeze exact versions for the paper:
+#   pip freeze > requirements-lock.txt
