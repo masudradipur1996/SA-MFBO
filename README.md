@@ -2,9 +2,6 @@
 
 Code for the paper "Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation" (AAAI-27).
 
-- **Extended version of the paper**, including the technical appendix: [`SA-MFBO_extended.pdf`](SA-MFBO_extended.pdf)
-- **Code**: the [`code`](code) folder
-
 This is the code that produced the results reported in the paper.
 
 ## Method
@@ -16,8 +13,6 @@ SA-MFBO combines three components:
 3. an **adaptive portfolio** that selects one feasible mechanism in each round using cost-normalised incumbent improvement.
 
 ## Repository structure
-
-The contents of the `code` folder are:
 
 ```text
 algorithm/             SA-MFBO, baselines, acquisition functions, and GP utilities
@@ -33,10 +28,9 @@ requirements-lock.txt  Frozen versions of the environment used for the experimen
 
 ## Installation
 
-Python 3.10 is recommended. All commands below are run from inside the `code` folder.
+Python 3.10 is recommended. All commands below are run from the repository root.
 
 ```bash
-cd code
 conda create -n sambo python=3.10 -y
 conda activate sambo
 python -m pip install --upgrade pip
@@ -187,7 +181,7 @@ Experiments use CPU execution and `torch.double`. A GPU is not required. Small n
 ```bibtex
 @inproceedings{ahmad2027samfbo,
   title     = {Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation},
-  author    = {Ahmad, Md Masud and Zhang, Yu and Discacciati, Marco and He, Haitao},
+  author    = {Ahmad, Md Masud and Zhang, Yu and Discacciati, Marco and {He Haitao}},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year      = {2027}
 }
@@ -195,4 +189,4 @@ Experiments use CPU execution and `torch.double`. A GPU is not required. Small n
 
 ## Licence
 
-Released under the MIT licence. See `code/LICENSE`.
+Released under the MIT licence. See `LICENSE`.
